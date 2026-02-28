@@ -1,0 +1,5 @@
+{
+  "name": "AI Research Agent Dashboard",
+  "description": "An AI agent dashboard that generates in-depth research reports with web search, paper analysis, and visualizations.",
+  "requestFramePermissions": []
+}
